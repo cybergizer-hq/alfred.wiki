@@ -1,1 +1,1 @@
-a
+Alfred uses Yandex to authenticate users. You can get more information about this in the gem [omniauth-yandex](https://github.com/evrone/omniauth-yandex).

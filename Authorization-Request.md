@@ -5,4 +5,8 @@ You can create an authorization request to Alfred (`https://alfred-cg.herokuapp.
 * _OPTIONAL_ `scope` (the scope of the access request, must match your Alfred application `scopes`)
 * _RECOMMENDED_ `state` (an opaque value used by the client to maintain state between the request and callback)
 
+As a result, your request should look like this `https://alfred-cg.herokuapp.com/oauth/authorize?client_id=qwertyuiop&redirect_uri=http%3A%2F%2Flocalhost%3A3000&response_type=code&scope=user&state=123456`
+
+! _Please note, when passing uri, replace all `/` to `%2F` and `:` to `%3A`_
+
 

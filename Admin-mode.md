@@ -8,5 +8,5 @@ In administrator mode, you can do the following things:
 * deleting users
 * activate and deactivate users (removal of access from user to all projects)
 
-If you need access to any of the projects, you need to contact the administrator.
+**_If you need access to any of the projects, you need to contact the administrator._**
 

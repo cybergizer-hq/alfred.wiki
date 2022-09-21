@@ -1,4 +1,4 @@
-Admin mode allows admins to track user data and manage access. The user is an administrator if the `is_admin` is true
+Admin mode allows admins to track user data and manage access. The user is an administrator if `is_admin` is true.
 
 If you need access to any of the projects, you need to contact the administrator.
 

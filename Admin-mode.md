@@ -1,6 +1,6 @@
-### Admin mode allows admins to track user data and manage access. If you need access to any of the projects, you need to contact the administrator.
+Admin mode allows admins to track user data and manage access. If you need access to any of the projects, you need to contact the administrator.
 
-_In administrator mode, you can do the following things:_
+In administrator mode, you can do the following things:
 * view users by category
 * creating new users
 * user update

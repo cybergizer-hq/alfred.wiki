@@ -2,22 +2,24 @@ After authorization in Alfred, it checks your token and, if it's valid, generate
 
 User json format example:
 
-`{`
+```json
+{
 
-  `"id": "1",`
+  "id": "1",
 
-  `"uid": "r5kFrwQie6GspyqU3rJkbpUQGY-wtEOtmhyipmfjyEh",`
+  "uid": "r5kFrwQie6GspyqU3rJkbpUQGY-wtEOtmhyipmfjyEh",
 
-  `"first_name": "John",`
+  "first_name": "John",
 
-  `"last_name": "Doe",`
+  "last_name": "Doe",
 
-  `"email": "john.doe@cybergizer.com",`
+  "email": "john.doe@cybergizer.com",
 
-  `"dob": "2000-04-23",`
+  "dob": "2000-04-23",
 
-  `"avatar": null`
+  "avatar": null
 
-`}`
+}
+```
 
 Note: `avatar` uses a `user.avatar.service_url`. [service_url](https://apidock.com/rails/v6.0.0/ActiveStorage/Blob/service_url) returns the URL of the blob on the service

@@ -17,7 +17,7 @@ User json format example:
 
   "dob": "2000-04-23",
 
-  "avatar": null
+  "avatar": "https://alfred-cg.herokuapp.com/rails/active_storage/database/....jpg"
 
 }
 ```

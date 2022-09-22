@@ -11,4 +11,4 @@ User json format example:
   "avatar": null
 }
 
-Note: `avatar` uses a `user.avatar.[service_url](https://apidock.com/rails/v6.0.0/ActiveStorage/Blob/service_url)` to returns the URL of the blob on the service
+Note: `avatar` uses a `user.avatar.service_url`. [service_url](https://apidock.com/rails/v6.0.0/ActiveStorage/Blob/service_url) returns the URL of the blob on the service
